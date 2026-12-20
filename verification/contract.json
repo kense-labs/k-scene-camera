@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 相机透视投影矩阵参数校验与视锥近/远平面比计算器，验证 FOV(1..179°)、宽高比与 0 < near < far。",
+  "domain": "视场角(0..180)、近平面与远平面关系共 24 组投影验证。",
+  "mutant": [
+    "    if req.fov_deg <= 0 || req.fov_deg >= 180 || req.aspect_milli <= 0 {",
+    "    if req.fov_deg <= 0 || req.fov_deg > 180 || req.aspect_milli <= 0 {"
+  ]
+}
