@@ -1,6 +1,6 @@
 # k-scene-camera
 
-K1487 · 相机投影 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1487 · 相机投影 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 相机透视投影矩阵参数校验与视锥近/远平面比计算器，验证 FOV(1..179°)、宽高比与 0 < near < far。
 
@@ -11,7 +11,7 @@ K1487 · 相机投影 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import scene_camera;`：
 
 ```sh
-k add kense-labs/k-scene-camera --version "^0.1.0"
+k add kense-labs/k-scene-camera --version "^0.1.1"
 k lock
 k audit
 ```
