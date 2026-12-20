@@ -1,7 +1,7 @@
 namespace scene_camera;
 
 import std;
-import .internal.core;
+import .internal.scene_camera_core;
 
 struct CameraSpec {
     fov_deg:      i64 = 60,
@@ -34,7 +34,7 @@ fn projection_matrix(req: CameraSpec&) -> ProjectionInfo {
     return ProjectionInfo {
         ok:                true,
         rc:                0,
-        depth_scale_milli: core::depth_scale_milli(req.near_milli, req.far_milli),
+        depth_scale_milli: scene_camera_core::depth_scale_milli(req.near_milli, req.far_milli),
         depth_ratio:       req.far_milli / req.near_milli,
     };
 }

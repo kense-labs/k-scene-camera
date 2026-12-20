@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_camera_core;
 
 import std;
 
