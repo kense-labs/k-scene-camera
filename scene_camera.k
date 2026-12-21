@@ -17,14 +17,14 @@ struct ProjectionInfo {
     depth_ratio:       i64  = 0,
 }
 
-fn camera_diagnostic(rc: i64) -> const u8[:] {
+inline fn camera_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_fov_or_aspect"; }
     if rc == 2 { return "invalid_clip_planes"; }
     return "unknown_error";
 }
 
-fn projection_matrix(req: CameraSpec&) -> ProjectionInfo {
+inline fn projection_matrix(req: CameraSpec&) -> ProjectionInfo {
     if req.fov_deg <= 0 || req.fov_deg >= 180 || req.aspect_milli <= 0 {
         return ProjectionInfo { ok: false, rc: 1, .. };
     }
